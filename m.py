@@ -17,11 +17,11 @@ HEADERS = {"User-Agent": "labs-cli/1.0"}
 WIPE_HASH = "4a60bf7d4bc1e485744cf7e8d0860524752fca1ce42331be7c439fd23043f151"
 
 HELP_TOP = """
-  1  or  faiml                   open a subject
-  faiml 3   /   faiml r 2        run a lab command on a subject directly
+  1  or  f                       open a subject (f, c, q, g or its number)
+  c 3   /   c r 2                run a lab command on a subject directly
   any text                       search labs in every subject
   l                              list subjects
-  q                              quit
+  q                              quit (to open subject Q type 3 or q 3)
 """
 
 HELP = """
@@ -313,7 +313,7 @@ def top(line, subjects, force):
         return None
     cmd, _, rest = line.partition(" ")
     low = cmd.lower()
-    if low in ("q", "quit", "exit"):
+    if (low == "q" and not rest.strip()) or low in ("quit", "exit"):
         return "quit"
     if low in ("h", "help", "?"):
         print(HELP_TOP)

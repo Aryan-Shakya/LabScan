@@ -1,9 +1,10 @@
 {
   "rewrites": [
-    { "source": "/l/:n", "destination": "/dl/2323l:n.py" },
-    { "source": "/c/:n", "destination": "/dl/cv/2323cv:n.py" },
-    { "source": "/q/:n", "destination": "/dl/qcai/2323qcai:n.py" },
-    { "source": "/g/:n", "destination": "/dl/genai/2323genai:n.py" },
+    { "source": "/l/:n", "destination": "/dl/f/Ffile:n.py" },
+    { "source": "/f/:n", "destination": "/dl/f/Ffile:n.py" },
+    { "source": "/c/:n", "destination": "/dl/c/Cfile:n.py" },
+    { "source": "/q/:n", "destination": "/dl/q/Qfile:n.py" },
+    { "source": "/g/:n", "destination": "/dl/g/Gfile:n.py" },
     { "source": "/m", "destination": "/m.py" }
   ]
 }

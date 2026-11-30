@@ -1,8 +1,8 @@
 {
   "subjects": [
-    { "id": "faiml", "name": "FAIML", "dir": "dl", "prefix": "" },
-    { "id": "cv", "name": "CV", "dir": "dl/cv", "prefix": "" },
-    { "id": "qcai", "name": "QCAI", "dir": "dl/qcai", "prefix": "" },
-    { "id": "genai", "name": "GenAI", "dir": "dl/genai", "prefix": "" }
+    { "id": "f", "name": "F", "dir": "dl/f", "prefix": "" },
+    { "id": "c", "name": "C", "dir": "dl/c", "prefix": "" },
+    { "id": "q", "name": "Q", "dir": "dl/q", "prefix": "" },
+    { "id": "g", "name": "G", "dir": "dl/g", "prefix": "" }
   ]
 }
