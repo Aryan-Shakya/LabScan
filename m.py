@@ -10,7 +10,6 @@ import time
 import urllib.request
 
 BASES = [os.environ["LABS_BASE"]] if os.environ.get("LABS_BASE") else [
-    "https://www.aryanshakya.in",
     "https://www.mattly.in",
 ]
 IN_COLAB = "google.colab" in sys.modules
