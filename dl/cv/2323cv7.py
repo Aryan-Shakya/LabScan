@@ -2,24 +2,35 @@
 
 import cv2
 from google.colab.patches import cv2_imshow
-import urllib.request
 
-import os
-if not os.path.exists('haarcascade_frontalface_default.xml'):
-    url = 'https://raw.githubusercontent.com/opencv/opencv/master/data/haarcascades/haarcascade_frontalface_default.xml'
-    urllib.request.urlretrieve(url, 'haarcascade_frontalface_default.xml')
+face_cascade = cv2.CascadeClassifier(
+    cv2.data.haarcascades + 'haarcascade_frontalface_default.xml'
+)
 
-face_cascade = cv2.CascadeClassifier('haarcascade_frontalface_default.xml')
+img = cv2.imread('/content/Purnima.jpeg')
 
-img = cv2.imread('face.jpg')
-gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+if img is None:
+    print("Error: Image not found. Check the file path.")
+else:
+    gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 
-faces = face_cascade.detectMultiScale(gray, scaleFactor=1.1, minNeighbors=5, minSize=(30, 30))
+    faces = face_cascade.detectMultiScale(
+        gray,
+        scaleFactor=1.1,
+        minNeighbors=5,
+        minSize=(30, 30)
+    )
 
-for (x, y, w, h) in faces:
-    cv2.rectangle(img, (x, y), (x + w, y + h), (0, 255, 0), 2)
+    for (x, y, w, h) in faces:
+        cv2.rectangle(
+            img,
+            (x, y),
+            (x + w, y + h),
+            (0, 255, 0),
+            2
+        )
 
-cv2_imshow(img)
+    cv2_imshow(img)
 
 # Algorithm
 # 1. Start the program.
